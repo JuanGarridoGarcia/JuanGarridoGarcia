@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Juan Garrido García. PhD in Computational Physics. Data science and scientific software, Seville, Spain." width="100%">
+  <img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. Machine learning, forecasting and causal inference. Seville, Spain." width="100%">
 </p>
 
 <p align="center">
@@ -8,20 +8,36 @@
   <a href="https://orcid.org/0000-0003-4116-3546"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.png"><img src="assets/orcid-light.png" alt="ORCID 0000-0003-4116-3546" height="40"></picture></a>
 </p>
 
-I am a computational physicist who builds software. During my PhD at the Universidad de Sevilla (cum laude, FPI fellowship) I was the only computational physicist on the project. I wrote and maintained the pipeline that turns microscopy images of the fly eye into 3D meshes, a finite-element model and curvature measurements, and that work is now published in *Nature Communications*.
+I am a data scientist with a PhD in Computational Physics (Universidad de Sevilla, cum laude, FPI fellowship). I build machine learning and forecasting systems that end in a decision, and I measure them by what that decision is worth.
 
-Since then I have been building data science projects in Python, from credit-risk modelling to causal inference.
+My PhD turned 3D microscopy images of the fly eye into measurements and a model that predicts its curvature. It is published in *Nature Communications*, with me as first author.
 
-**Currently looking for data science and software roles, remote or in Seville.**
+**Currently looking for data scientist roles, remote or in Seville.**
 
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/JuanGarridoGarcia/A-Deep-Dive-into-Expected-Loss-through-Credit-Scoring-Industry-Standard-Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.png"><img src="assets/credit-light.png" alt="Credit risk: Expected Loss under Basel II/III. PD, LGD and Expected Loss models on 2.1M Lending Club loans. 2.14M loans scored, predicted loss 0.99 of the realised loss on unseen loans, AUC-ROC 0.685 on the test split." width="49%"></picture></a>
-  <a href="https://github.com/JuanGarridoGarcia/More-Milk-Same-Price-Causal-Evaluation-EU-Milk-Quota-Abolition-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/milk-dark.png"><img src="assets/milk-light.png" alt="More Milk, Same Price: causal evaluation of the 2015 EU milk-quota abolition. +11% milk volume by 2019, no price gap against controls, about +9% farm income." width="49%"></picture></a>
+  <a href="https://github.com/JuanGarridoGarcia/credit-risk-mlops"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/system-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/system-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.png"><img src="assets/system-light.png" alt="Autonomous Credit Risk. Scores real loans, decides which ones to buy, watches itself and retrains. In a simulated test from February to October 2015 it returned 4.82% a year, against 3.93% buying by Lending Club's grade, and was ahead in 9 of 9 months. Not adjusted for risk." width="100%"></picture></a><br>
+  <a href="https://juangarridogarcia.github.io/credit-risk-mlops/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/JuanGarridoGarcia/credit-risk-mlops#the-whole-system">3-minute video</a> &nbsp;·&nbsp; <a href="https://github.com/JuanGarridoGarcia/credit-risk-mlops">Code</a>
 </p>
 <p align="center">
-  <a href="https://github.com/ComplexOrganizationOfLivingMatter/DrosophilaEyeCurvature"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thesis-dark.png"><img src="assets/thesis-light.png" alt="DrosophilaEyeCurvature: the MATLAB pipeline behind my PhD thesis, from segmentation to mesh, finite-element model and curvature." width="99%"></picture></a>
+  <a href="https://github.com/JuanGarridoGarcia/electricity-price-battery-mlops"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/power-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/power-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/power-dark.png"><img src="assets/power-light.png" alt="Electricity Prices and a Battery. Every morning it forecasts the 96 Spanish power prices of the next day and plans a simulated battery. On a held-out test year it captured 94% of the euros possible with perfect foresight, 8.56 euros a day more than the best simple rule." width="100%"></picture></a><br>
+  <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/">Tomorrow's forecast</a> &nbsp;·&nbsp; <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/monitoring.html">Live monitoring</a> &nbsp;·&nbsp; <a href="https://github.com/JuanGarridoGarcia/electricity-price-battery-mlops">Code</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JuanGarridoGarcia/public-tender-agents"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tender-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/tender-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/tender-dark.png"><img src="assets/tender-light.png" alt="Public Tender Agents, in construction. LLM agents read Spanish public tenders and help a company decide whether to bid. On 134 unseen tenders, one agent with two readings and a reviewer missed no make-or-break requirement in 86% of them, against 78% for a team of agents and 75% for one agent. The team did not win. The reinforced agent stayed." width="100%"></picture></a><br>
+  <a href="https://github.com/JuanGarridoGarcia/public-tender-agents/blob/main/docs/evaluation.md#13-the-tie-break">How it was judged</a> &nbsp;·&nbsp; <a href="https://github.com/JuanGarridoGarcia/public-tender-agents">Code</a>
+</p>
+
+On these three systems I made the decisions and orchestrated the AI agents that wrote the code. Nothing taken on trust.
+
+<p align="center">
+  <a href="https://github.com/JuanGarridoGarcia/A-Deep-Dive-into-Expected-Loss-through-Credit-Scoring-Industry-Standard-Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.png"><img src="assets/credit-light.png" alt="Expected Loss under Basel II/III, the research behind the credit system. It caught the leakage behind a flattering 0.773 AUC. Honest AUC: 0.685. 2.14M loans scored, predicted loss 0.99 of the realised loss on unseen loans." width="400"></picture></a>
+  <a href="https://github.com/JuanGarridoGarcia/More-Milk-Same-Price-Causal-Evaluation-EU-Milk-Quota-Abolition-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/milk-dark.png"><img src="assets/milk-light.png" alt="More Milk, Same Price: causal evaluation of the 2015 EU milk-quota abolition. +11% milk volume by 2019, no price gap against controls, about +9% farm income." width="400"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ComplexOrganizationOfLivingMatter/DrosophilaEyeCurvature"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/thesis-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/thesis-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/thesis-dark.png"><img src="assets/thesis-light.png" alt="DrosophilaEyeCurvature: the MATLAB pipeline behind my PhD thesis, from segmentation to mesh, finite-element model and curvature." width="100%"></picture></a>
 </p>
 
 ## Publications
@@ -44,14 +60,14 @@ Since then I have been building data science projects in Python, from credit-ris
 
 ## Toolbox
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.png"><img src="assets/toolbox-light.png" alt="Python, scikit-learn, SQL, MATLAB, Java, Git, Linux, Bash" width="686"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolbox-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/toolbox-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.png"><img src="assets/toolbox-light.png" alt="Python, SQL, PostgreSQL, scikit-learn, PyTorch, MLflow, FastAPI, Docker, AWS, Terraform, CI/CD with GitHub Actions, Git, Linux, MATLAB" width="800"></picture>
 
-Also: pandas, NumPy, SciPy, LightGBM, CatBoost, SHAP and pyfixest.
+Also: pandas, Polars, NumPy, SciPy, LightGBM, XGBoost, CatBoost, SHAP, pyfixest, LangGraph, MCP, Prefect, Grafana, Java and Bash.
 
 <details>
 <summary>About the images</summary>
 <br>
 The banner and the thesis card show a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
 Figure adapted from <a href="https://doi.org/10.1038/s41467-026-74276-6">Garrido-García et al., <i>Nature Communications</i> 2026</a>.
-Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence).
+Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence), except MLflow, drawn from its logo.
 </details>
