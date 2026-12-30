@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root { --fg: #1f2328; --note: #c8451f; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f0f6fc; --note: #ff8a65; } }
+  html, body { margin: 0; background: transparent; color: var(--fg); }
+  body { padding: 4px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+  .h { width: 1280px; padding: 6px 0 10px; }
+  .h b { font: 700 50px/1.1 Fraunces; display: block; letter-spacing: -.5px; }
+  .h span { font: 700 34px/1.15 Caveat; color: var(--note); display: block; margin-top: 8px; }
+  @media (max-width: 700px) { .h { width: 640px; } .h b { font-size: 56px; } .h span { font-size: 40px; } }
+</style>
+</head>
+<body>
+<div id="title-work" class="h"><b>Selected work</b><span>I made the decisions. I orchestrated the AI agents that wrote the code. Nothing taken on trust.</span></div>
+<div id="title-research" class="h"><b>Research</b></div>
+<div id="title-toolbox" class="h"><b>Toolbox</b></div>
+</body>
+</html>
