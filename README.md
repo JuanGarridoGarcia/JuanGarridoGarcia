@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Juan Garrido García. PhD in Computational Physics. Data science and scientific software, Seville, Spain." width="100%">
+  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.png"><img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. End to end, from raw data to business value: data, model, decision, value. Seville, Spain." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -8,23 +8,59 @@
   <a href="https://orcid.org/0000-0003-4116-3546"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.png"><img src="assets/orcid-light.png" alt="ORCID 0000-0003-4116-3546" height="40"></picture></a>
 </p>
 
-I am a computational physicist who builds software. During my PhD at the Universidad de Sevilla (cum laude, FPI fellowship) I was the only computational physicist on the project. I wrote and maintained the pipeline that turns microscopy images of the fly eye into 3D meshes, a finite-element model and curvature measurements, and that work is now published in *Nature Communications*.
+My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision. A good score is nice, but what I really want to know is whether the business is better off.
 
-Since then I have been building data science projects in Python, from credit-risk modelling to causal inference.
+PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship).
 
-**Currently looking for data science and software roles, remote or in Seville.**
+**Currently looking for data scientist roles, remote or in Seville.**
 
-## Selected work
+### <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-work-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/title-work-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/title-work-dark.png"><img src="assets/title-work-light.png" alt="Selected work. I made the decisions. I orchestrated the AI agents that wrote the code. Nothing taken on trust." width="100%"></picture>
 
 <p align="center">
-  <a href="https://github.com/JuanGarridoGarcia/A-Deep-Dive-into-Expected-Loss-through-Credit-Scoring-Industry-Standard-Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.png"><img src="assets/credit-light.png" alt="Credit risk: Expected Loss under Basel II/III. PD, LGD and Expected Loss models on 2.1M Lending Club loans. 2.14M loans scored, predicted loss 0.99 of the realised loss on unseen loans, AUC-ROC 0.685 on the test split." width="49%"></picture></a>
-  <a href="https://github.com/JuanGarridoGarcia/More-Milk-Same-Price-Causal-Evaluation-EU-Milk-Quota-Abolition-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/milk-dark.png"><img src="assets/milk-light.png" alt="More Milk, Same Price: causal evaluation of the 2015 EU milk-quota abolition. +11% milk volume by 2019, no price gap against controls, about +9% farm income." width="49%"></picture></a>
+  <a href="https://juangarridogarcia.github.io/credit-risk-mlops/"><picture><source media="(max-width: 600px)" srcset="assets/credit-phone.png"><img src="assets/credit.png" alt="Autonomous Credit Risk. It trains, tests and deploys its own models. In a simulated test on unseen loans, February to October 2015, it returned 4.82% a year against 3.93% buying by Lending Club's grade, and was ahead in 9 of 9 months. Not adjusted for risk. LightGBM, MLflow, FastAPI, PostgreSQL, Docker, AWS, Terraform." width="100%"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ComplexOrganizationOfLivingMatter/DrosophilaEyeCurvature"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thesis-dark.png"><img src="assets/thesis-light.png" alt="DrosophilaEyeCurvature: the MATLAB pipeline behind my PhD thesis, from segmentation to mesh, finite-element model and curvature." width="99%"></picture></a>
+  <a href="https://juangarridogarcia.github.io/credit-risk-mlops/"><img src="assets/btn-credit-demo.png" alt="Live demo" height="42"></a> &nbsp;
+  <a href="https://github.com/JuanGarridoGarcia/credit-risk-mlops#the-whole-system"><img src="assets/btn-credit-video.png" alt="3-minute video" height="42"></a> &nbsp;
+  <a href="https://github.com/JuanGarridoGarcia/credit-risk-mlops"><img src="assets/btn-credit-code.png" alt="Code" height="42"></a>
 </p>
 
-## Publications
+<br>
+
+<p align="center">
+  <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/"><picture><source media="(max-width: 600px)" srcset="assets/power-phone.png"><img src="assets/power.png" alt="Electricity Prices and a Battery. Every morning it forecasts the 96 Spanish power prices of the next day, with their uncertainty, and plans a simulated battery. On a held-out year it captured 94% of the euros possible with perfect foresight, 8.56 euros a day over the best simple rule. PyTorch, LightGBM, LASSO, HiGHS, MLflow, Docker, AWS." width="100%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/"><img src="assets/btn-power-forecast.png" alt="Tomorrow's forecast" height="42"></a> &nbsp;
+  <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/monitoring.html"><img src="assets/btn-power-monitoring.png" alt="Live monitoring" height="42"></a> &nbsp;
+  <a href="https://github.com/JuanGarridoGarcia/electricity-price-battery-mlops"><img src="assets/btn-power-code.png" alt="Code" height="42"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/JuanGarridoGarcia/public-tender-agents"><picture><source media="(max-width: 600px)" srcset="assets/tender-phone.png"><img src="assets/tender.png" alt="Public Tender Agents, in construction. AI agents that read Spanish public tenders and help a company decide whether to bid. In 86% of 134 unseen tenders no make-or-break requirement was missed, against 78% for a team of agents, which did not win and did not stay. LangGraph, MCP, Qwen, LightGBM, CatBoost." width="100%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/JuanGarridoGarcia/public-tender-agents/blob/main/docs/evaluation.md#13-the-tie-break"><img src="assets/btn-tender-judged.png" alt="How it was judged" height="42"></a> &nbsp;
+  <a href="https://github.com/JuanGarridoGarcia/public-tender-agents"><img src="assets/btn-tender-code.png" alt="Code" height="42"></a>
+</p>
+
+<br>
+
+### <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-research-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/title-research-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/title-research-dark.png"><img src="assets/title-research-light.png" alt="Research" width="100%"></picture>
+
+<p align="center">
+  <a href="https://doi.org/10.1038/s41467-026-74276-6"><picture><source media="(max-width: 600px)" srcset="assets/thesis-phone.png"><img src="assets/thesis.png" alt="PhD thesis, Nature Communications 2026. How a fly's eye gets its curve: from 3D microscopy images to a finite-element model that predicts curvature." width="100%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://doi.org/10.1038/s41467-026-74276-6"><img src="assets/btn-thesis-paper.png" alt="Read the paper" height="42"></a> &nbsp;
+  <a href="https://github.com/ComplexOrganizationOfLivingMatter/DrosophilaEyeCurvature"><img src="assets/btn-thesis-code.png" alt="Code" height="42"></a>
+</p>
+
+<br>
+
+**Publications**
 
 - [**A natural programmable metamaterial controls 3D curvature of compound eyes**](https://doi.org/10.1038/s41467-026-74276-6)<br>
   **Garrido-García, J.**, Walther, R.F., Torres-Tirado, J., Andrés-San Román, J.A., Sanz-Herrera, J.A., Pichaud, F., Casares, F. & Escudero, L.M.<br>
@@ -42,16 +78,19 @@ Since then I have been building data science projects in Python, from credit-ris
   de Navascués, P., **Garrido-García, J.**, Cotrino, J., Rodríguez González-Elipe, A. & Gómez Ramírez, A.M.<br>
   *ACS Sustainable Chemistry & Engineering* (2023).
 
-## Toolbox
+<br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.png"><img src="assets/toolbox-light.png" alt="Python, scikit-learn, SQL, MATLAB, Java, Git, Linux, Bash" width="686"></picture>
+### <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-toolbox-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/title-toolbox-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/title-toolbox-dark.png"><img src="assets/title-toolbox-light.png" alt="Toolbox" width="100%"></picture>
 
-Also: pandas, NumPy, SciPy, LightGBM, CatBoost, SHAP and pyfixest.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolbox-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/toolbox-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.png"><img src="assets/toolbox-light.png" alt="Python, SQL, PostgreSQL, scikit-learn, PyTorch, MLflow, FastAPI, Docker, AWS, Terraform, CI/CD with GitHub Actions, Git, Linux, MATLAB" width="800"></picture>
+
+Also: pandas, Polars, NumPy, SciPy, LightGBM, CatBoost, SHAP, LangGraph, MCP, Prefect, Grafana, Java and Bash.
 
 <details>
 <summary>About the images</summary>
 <br>
-The banner and the thesis card show a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
+The thesis cover shows a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
 Figure adapted from <a href="https://doi.org/10.1038/s41467-026-74276-6">Garrido-García et al., <i>Nature Communications</i> 2026</a>.
-Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence).
+Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence), except MLflow, drawn from its logo. Titles in Fraunces and Caveat (OFL licence).
+The bars of the electricity cover are the 365 days of its test year. The quotes of the tender cover come from <a href="https://github.com/JuanGarridoGarcia/public-tender-agents/blob/main/evaluation/opened/exam/20060698.json">a real tender</a> (Origen de los datos: Ministerio de Hacienda).
 </details>

@@ -1,35 +1,28 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
 <style>
-  html, body { margin: 0; background: transparent; }
-  .banner {
-    width: 1280px; height: 360px; box-sizing: border-box;
-    background: #000; border-radius: 16px; overflow: hidden;
-    position: relative; font-family: "Inter", sans-serif; color: #f0f3f6;
+  html, body { margin: 0; background: transparent; font-family: Inter, sans-serif; }
+  body { padding: 4px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+  .bn { width: 1280px; height: 360px; box-sizing: border-box; border-radius: 24px; overflow: hidden; position: relative; flex: none; background: #10151c; color: #f2f5f8; }
+  .t { position: absolute; left: 64px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; }
+  h1 { font: 700 62px/1.1 Fraunces; margin: 0; letter-spacing: -.5px; }
+  p { margin: 0; } .r { font-size: 28px; font-weight: 600; margin-top: 16px; }
+  .s { font-size: 23px; margin-top: 12px; } .l { font-size: 18px; margin-top: 14px; }
+  .art { position: absolute; right: 0; top: 0; width: 600px; bottom: 0; display: flex; align-items: center; } .art svg { width: 100%; }
+  .art text { font: 600 23px Inter, sans-serif; }
+  .a .r { color: #7be0b0; } .c .r { color: #ffb454; } .a .s, .c .s { color: #c3ccd6; } .a .l, .c .l { color: #8793a1; }
+  .b { background: #f7f5ef; color: #171b1e; box-shadow: inset 0 0 0 2px #dedacd; } .b .r { color: #0b7a57; } .b .s { color: #41494d; } .b .l { color: #6b7478; }
+  @media (max-width: 700px) {
+    .bn { width: 640px; height: 560px; } .t { left: 36px; right: 36px; top: 36px; bottom: auto; }
+    h1 { font-size: 56px; } .r { font-size: 32px; } .s { font-size: 28px; } .l { font-size: 23px; }
+    .art { top: auto; bottom: 0; left: 0; width: 100%; height: 290px; }
   }
-  .eye {
-    position: absolute; right: 48px; top: -14px; height: 388px;
-  }
-  .text { position: absolute; left: 64px; top: 0; bottom: 0;
-          display: flex; flex-direction: column; justify-content: center; }
-  h1 { font-size: 62px; font-weight: 600; margin: 0 0 18px; letter-spacing: -0.5px; }
-  .role { font-size: 31px; font-weight: 500; margin: 0 0 14px; }
-  .sub { font-size: 24px; font-weight: 400; color: #a3acb6; margin: 0; }
-  .accent { width: 56px; height: 4px; border-radius: 2px; margin-bottom: 26px;
-            background: linear-gradient(90deg, #3ddc5a, #e33ce6); }
 </style>
 </head>
 <body>
-  <div class="banner">
-    <img class="eye" src="eye_crop.png" alt="">
-    <div class="text">
-      <div class="accent"></div>
-      <h1>Juan Garrido García</h1>
-      <p class="role">PhD in Computational Physics</p>
-      <p class="sub">Data science and scientific software &nbsp;·&nbsp; Seville, Spain</p>
-    </div>
-  </div>
+<div id="banner" class="bn c"><div class="art"><svg viewBox="0 0 700 360"><circle cx="95" cy="165" r="44" fill="#1a222d" stroke="#e8edf2" stroke-width="2"/><g transform="translate(73 143)" fill="none" stroke="#e8edf2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="22" cy="8" rx="17" ry="7"/><path d="M5 8v28c0 4 8 7 17 7s17-3 17-7V8M5 22c0 4 8 7 17 7s17-3 17-7"/></g><text x="95" y="246" text-anchor="middle" fill="#e8edf2">Data</text><path d="M148 165h58m-9-8l9 8-9 8" fill="none" stroke="#5b6675" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="260" cy="165" r="44" fill="#1a222d" stroke="#e8edf2" stroke-width="2"/><g transform="translate(238 143)" fill="none" stroke="#e8edf2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 40C14 40 16 8 40 6M4 6v36h38"/></g><text x="260" y="246" text-anchor="middle" fill="#e8edf2">Model</text><path d="M313 165h58m-9-8l9 8-9 8" fill="none" stroke="#5b6675" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="425" cy="165" r="44" fill="#1a222d" stroke="#e8edf2" stroke-width="2"/><g transform="translate(403 143)" fill="none" stroke="#e8edf2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 42V26L7 8M22 26L37 8M7 18V8h10M37 18V8H27"/></g><text x="425" y="246" text-anchor="middle" fill="#e8edf2">Decision</text><path d="M478 165h58m-9-8l9 8-9 8" fill="none" stroke="#5b6675" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="590" cy="165" r="44" fill="#ffb454" stroke="#ffb454" stroke-width="2"/><g transform="translate(568 143)" fill="none" stroke="#10151c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 34l11-12 8 7 15-19M39 21V10H28"/></g><text x="590" y="246" text-anchor="middle" fill="#ffb454">Value</text></svg></div><div class="t"><h1>Juan Garrido García</h1><p class="r">Data Scientist, PhD</p><p class="s">End to end, from raw data to business value.</p><p class="l">Seville, Spain</p></div></div>
 </body>
 </html>
