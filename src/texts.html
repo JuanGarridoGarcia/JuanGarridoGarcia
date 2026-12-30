@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root { --fg: #1f2328; --muted: #59636e; --note: #c8451f; --accent: #a85a00; --pub: #a21caf; --bg: #faf9f6; --border: #dcd8cd; --ok: #0b7a57; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f0f6fc; --muted: #a3acb6; --note: #ff8a65; --accent: #ffb454; --pub: #e879f9; --bg: #10151c; --border: #2f3742; --ok: #7be0b0; } }
+  html, body { margin: 0; background: transparent; color: var(--fg); font-family: Inter, sans-serif; }
+  body { padding: 4px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+  body > div { width: 1280px; box-sizing: border-box; flex: none; }
+  #intro { padding: 14px 8px 18px; }
+  #intro .say { font: 600 37px/1.38 Fraunces; margin: 0; letter-spacing: -.2px; }
+  #intro .say b { font-weight: 600; color: var(--accent); }
+  #intro .hand { font: 700 40px/1.15 Caveat; color: var(--note); margin: 20px 0 0; }
+  .facts { display: flex; gap: 16px; margin-top: 30px; }
+  .f { border: 2px solid var(--border); background: var(--bg); border-radius: 16px; padding: 16px 24px; flex: 1; }
+  .f b { display: block; font: 700 25px/1.25 Fraunces; } .f span { display: block; font-size: 20px; color: var(--muted); margin-top: 4px; }
+  .f.open { border-color: var(--ok); } .f.open b::before { content: ""; display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: var(--ok); margin-right: 12px; vertical-align: 2px; }
+  .pub { border: 2px solid var(--border); border-left: 8px solid var(--border); background: var(--bg); border-radius: 16px; padding: 22px 30px 22px 28px; }
+  .pub.first { border-left-color: var(--pub); }
+  .j { font-size: 20px; color: var(--muted); } .j span { font: 700 22px Fraunces; color: var(--pub); }
+  .j em { float: right; font: 700 28px/1 Caveat; color: var(--note); }
+  h3 { text-wrap: balance; font: 700 28px/1.28 Fraunces; margin: 8px 0 0; } .pub.first h3 { font-size: 32px; }
+  .pub p { font-size: 18.5px; line-height: 1.45; color: var(--muted); margin: 8px 0 0; } .pub p b { color: var(--fg); font-weight: 700; }
+  #title-publications { font: 700 36px/1.2 Fraunces; padding: 6px 0 8px; }
+  #also { display: flex; flex-wrap: wrap; gap: 10px; padding: 4px 8px 8px; }
+  #also span { font-size: 20px; font-weight: 500; padding: 7px 17px; border-radius: 999px; border: 2px solid var(--border); background: var(--bg); }
+  @media (max-width: 700px) {
+    body > div { width: 640px; }
+    #intro .say { font-size: 36px; } #intro .hand { font-size: 42px; }
+    .facts { flex-direction: column; } .f b { font-size: 28px; } .f span { font-size: 25px; }
+    .j { font-size: 24px; } .j span { font-size: 26px; } .j em { float: none; display: block; font-size: 34px; margin-top: 6px; }
+    h3, .pub.first h3 { font-size: 32px; } .pub p { font-size: 24px; }
+    #title-publications { font-size: 46px; } #also span { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<div id="intro"><p class="say">My background in computational physics taught me to <b>distrust a result that looks too good</b>. I bring that judgement to data science. I build systems <b>end to end</b>, from raw data to a decision.</p>
+<p class="hand">A good score is nice, but what I really want to know is whether the business is better off.</p>
+<div class="facts"><div class="f"><b>PhD in Computational Physics</b><span>Universidad de Sevilla. Cum laude, FPI fellowship.</span></div><div class="f open"><b>Looking for data scientist roles</b><span>Remote or in Seville.</span></div></div></div>
+<div id="title-publications">Publications</div>
+<div id="pub-eye" class="pub first"><div class="j"><span>Nature Communications</span> 17, 5553 (2026)<em>First author</em></div><h3>A natural programmable metamaterial controls 3D curvature of compound eyes</h3><p><b>Garrido-García, J.</b>, Walther, R.F., Torres-Tirado, J., Andrés-San Román, J.A., Sanz-Herrera, J.A., Pichaud, F., Casares, F. &amp; Escudero, L.M.</p></div>
+<div id="pub-shells" class="pub"><div class="j"><span>Advanced Science</span> (2026)</div><h3>The interplay of curvature, geometry and topology shapes tissue organisation in epithelial shells</h3><p>Morato, L., Andrés-San Román, J.A., <b>Garrido-García, J.</b>, Gordillo-Vázquez, C., Palacios, A.M., Lidueña-Fernández, E., McDole, K., Gómez-Gálvez, P., Annese, V. &amp; Escudero, L.M.</p></div>
+<div id="pub-packing" class="pub"><div class="j"><span>Development</span> (2024)</div><h3>Local and global changes in cell density induce reorganisation of 3D packing in a proliferating epithelium</h3><p>Barone, V., Tagua, A.J., Andrés-San Román, J.A., Hamdoun, A., <b>Garrido-García, J.</b>, Lyons, D. &amp; Escudero, L.M.</p></div>
+<div id="pub-plasma" class="pub"><div class="j"><span>ACS Sustainable Chemistry &amp; Engineering</span> (2023)</div><h3>Incorporation of a Metal Catalyst for Ammonia Synthesis in a Ferroelectric Packed-Bed Plasma Reactor: Does It Really Matter?</h3><p>de Navascués, P., <b>Garrido-García, J.</b>, Cotrino, J., Rodríguez González-Elipe, A. &amp; Gómez Ramírez, A.M.</p></div>
+<div id="also"><span>pandas</span><span>Polars</span><span>NumPy</span><span>SciPy</span><span>LightGBM</span><span>CatBoost</span><span>SHAP</span><span>LangGraph</span><span>MCP</span><span>Prefect</span><span>Grafana</span><span>Java</span><span>Bash</span></div>
+</body>
+</html>
