@@ -8,7 +8,7 @@
   <a href="https://orcid.org/0000-0003-4116-3546"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.png"><img src="assets/orcid-light.png" alt="ORCID 0000-0003-4116-3546" height="40"></picture></a>
 </p>
 
-My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision, and I choose them by the metric that matters to the business, not by the one that flatters the model.
+My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision. A good score is nice, but what I really want to know is whether the business is better off.
 
 PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship).
 
