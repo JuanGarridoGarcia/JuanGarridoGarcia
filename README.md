@@ -8,11 +8,9 @@
   <a href="https://orcid.org/0000-0003-4116-3546"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.png"><img src="assets/orcid-light.png" alt="ORCID 0000-0003-4116-3546" height="40"></picture></a>
 </p>
 
-My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision. A good score is nice, but what I really want to know is whether the business is better off.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intro-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/intro-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.png"><img src="assets/intro-light.png" alt="My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision. A good score is nice, but what I really want to know is whether the business is better off. PhD in Computational Physics, Universidad de Sevilla, cum laude, FPI fellowship. Looking for data scientist roles, remote or in Seville." width="100%"></picture>
 
-PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship).
-
-**Currently looking for data scientist roles, remote or in Seville.**
+<br>
 
 ### <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-work-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/title-work-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/title-work-dark.png"><img src="assets/title-work-light.png" alt="Selected work. I made the decisions. I orchestrated the AI agents that wrote the code. Nothing taken on trust." width="100%"></picture>
 
@@ -60,23 +58,21 @@ PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship)
 
 <br>
 
-**Publications**
+#### <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-publications-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/title-publications-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/title-publications-dark.png"><img src="assets/title-publications-light.png" alt="Publications" width="100%"></picture>
 
-- [**A natural programmable metamaterial controls 3D curvature of compound eyes**](https://doi.org/10.1038/s41467-026-74276-6)<br>
-  **Garrido-García, J.**, Walther, R.F., Torres-Tirado, J., Andrés-San Román, J.A., Sanz-Herrera, J.A., Pichaud, F., Casares, F. & Escudero, L.M.<br>
-  *Nature Communications* 17, 5553 (2026). Featured in [La Razón](https://www.larazon.es/ciencia/cientificos-espanoles-descubren-nuevo-material-inspirado-ojo-moscas_202606306a4385a426ebc75a77f86a95.html), [eldiario.es](https://www.eldiario.es/spin/investigadores-espanoles-descubren-ojo-mosca-utiliza-ingenieria-ultima-generacion-pm_1_13345597.html) and [Europa Press](https://www.europapress.es/andalucia/noticia-investigadores-andaluces-descubren-primer-metamaterial-programable-organismo-vivo-20260630110648.html).
+<a href="https://doi.org/10.1038/s41467-026-74276-6"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pub-eye-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/pub-eye-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/pub-eye-dark.png"><img src="assets/pub-eye-light.png" alt="A natural programmable metamaterial controls 3D curvature of compound eyes. Garrido-García, J., Walther, R.F., Torres-Tirado, J., Andrés-San Román, J.A., Sanz-Herrera, J.A., Pichaud, F., Casares, F. &amp; Escudero, L.M. Nature Communications 17, 5553 (2026)." width="100%"></picture></a>
 
-- [The interplay of curvature, geometry and topology shapes tissue organisation in epithelial shells](https://doi.org/10.1002/advs.77487)<br>
-  Morato, L., Andrés-San Román, J.A., **Garrido-García, J.**, Gordillo-Vázquez, C., Palacios, A.M., Lidueña-Fernández, E., McDole, K., Gómez-Gálvez, P., Annese, V. & Escudero, L.M.<br>
-  *Advanced Science* (2026).
+<p align="center">
+  <a href="https://www.larazon.es/ciencia/cientificos-espanoles-descubren-nuevo-material-inspirado-ojo-moscas_202606306a4385a426ebc75a77f86a95.html"><img src="assets/btn-press-razon.png" alt="Featured in La Razón" height="42"></a> &nbsp;
+  <a href="https://www.eldiario.es/spin/investigadores-espanoles-descubren-ojo-mosca-utiliza-ingenieria-ultima-generacion-pm_1_13345597.html"><img src="assets/btn-press-eldiario.png" alt="Featured in eldiario.es" height="42"></a> &nbsp;
+  <a href="https://www.europapress.es/andalucia/noticia-investigadores-andaluces-descubren-primer-metamaterial-programable-organismo-vivo-20260630110648.html"><img src="assets/btn-press-europapress.png" alt="Featured in Europa Press" height="42"></a>
+</p>
 
-- [Local and global changes in cell density induce reorganisation of 3D packing in a proliferating epithelium](https://doi.org/10.1242/dev.202362)<br>
-  Barone, V., Tagua, A.J., Andrés-San Román, J.A., Hamdoun, A., **Garrido-García, J.**, Lyons, D. & Escudero, L.M.<br>
-  *Development* (2024).
+<a href="https://doi.org/10.1002/advs.77487"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pub-shells-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/pub-shells-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/pub-shells-dark.png"><img src="assets/pub-shells-light.png" alt="The interplay of curvature, geometry and topology shapes tissue organisation in epithelial shells. Morato, L., Andrés-San Román, J.A., Garrido-García, J., Gordillo-Vázquez, C., Palacios, A.M., Lidueña-Fernández, E., McDole, K., Gómez-Gálvez, P., Annese, V. &amp; Escudero, L.M. Advanced Science (2026)." width="100%"></picture></a>
 
-- [Incorporation of a Metal Catalyst for Ammonia Synthesis in a Ferroelectric Packed-Bed Plasma Reactor: Does It Really Matter?](https://doi.org/10.1021/acssuschemeng.2c05877)<br>
-  de Navascués, P., **Garrido-García, J.**, Cotrino, J., Rodríguez González-Elipe, A. & Gómez Ramírez, A.M.<br>
-  *ACS Sustainable Chemistry & Engineering* (2023).
+<a href="https://doi.org/10.1242/dev.202362"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pub-packing-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/pub-packing-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/pub-packing-dark.png"><img src="assets/pub-packing-light.png" alt="Local and global changes in cell density induce reorganisation of 3D packing in a proliferating epithelium. Barone, V., Tagua, A.J., Andrés-San Román, J.A., Hamdoun, A., Garrido-García, J., Lyons, D. &amp; Escudero, L.M. Development (2024)." width="100%"></picture></a>
+
+<a href="https://doi.org/10.1021/acssuschemeng.2c05877"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pub-plasma-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/pub-plasma-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/pub-plasma-dark.png"><img src="assets/pub-plasma-light.png" alt="Incorporation of a Metal Catalyst for Ammonia Synthesis in a Ferroelectric Packed-Bed Plasma Reactor: Does It Really Matter?. de Navascués, P., Garrido-García, J., Cotrino, J., Rodríguez González-Elipe, A. &amp; Gómez Ramírez, A.M. ACS Sustainable Chemistry &amp; Engineering (2023)." width="100%"></picture></a>
 
 <br>
 
@@ -84,7 +80,7 @@ PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship)
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolbox-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/toolbox-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.png"><img src="assets/toolbox-light.png" alt="Python, SQL, PostgreSQL, scikit-learn, PyTorch, MLflow, FastAPI, Docker, AWS, Terraform, CI/CD with GitHub Actions, Git, Linux, MATLAB" width="800"></picture>
 
-Also: pandas, Polars, NumPy, SciPy, LightGBM, CatBoost, SHAP, LangGraph, MCP, Prefect, Grafana, Java and Bash.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/also-phone-dark.png"><source media="(max-width: 600px)" srcset="assets/also-phone-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.png"><img src="assets/also-light.png" alt="Also: pandas, Polars, NumPy, SciPy, LightGBM, CatBoost, SHAP, LangGraph, MCP, Prefect, Grafana, Java, Bash" width="100%"></picture>
 
 <details>
 <summary>About the images</summary>
