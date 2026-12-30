@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. Machine learning, forecasting and AI agents. Seville, Spain." width="100%">
+  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.png"><img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. I build models that end in a decision. Seville, Spain." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -8,7 +8,9 @@
   <a href="https://orcid.org/0000-0003-4116-3546"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.png"><img src="assets/orcid-light.png" alt="ORCID 0000-0003-4116-3546" height="40"></picture></a>
 </p>
 
-I am a data scientist with a PhD in Computational Physics (Universidad de Sevilla, cum laude, FPI fellowship). I build machine learning and forecasting systems that end in a decision, and I measure them by what that decision is worth.
+My background in computational physics taught me to distrust a result that looks too good. I bring that judgement to data science. I build systems end to end, from raw data to a decision, and I choose them by the metric that matters to the business, not by the one that flatters the model.
+
+PhD in Computational Physics, Universidad de Sevilla (cum laude, FPI fellowship).
 
 **Currently looking for data scientist roles, remote or in Seville.**
 
@@ -87,7 +89,7 @@ Also: pandas, Polars, NumPy, SciPy, LightGBM, CatBoost, SHAP, LangGraph, MCP, Pr
 <details>
 <summary>About the images</summary>
 <br>
-The banner and the thesis cover show a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
+The forecast in the banner is an illustration, not real data. The thesis cover shows a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
 Figure adapted from <a href="https://doi.org/10.1038/s41467-026-74276-6">Garrido-García et al., <i>Nature Communications</i> 2026</a>.
 Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence), except MLflow, drawn from its logo. Titles in Fraunces and Caveat (OFL licence).
 The bars of the electricity cover are the 365 days of its test year. The quotes of the tender cover come from <a href="https://github.com/JuanGarridoGarcia/public-tender-agents/blob/main/evaluation/opened/exam/20060698.json">a real tender</a> (Origen de los datos: Ministerio de Hacienda).
