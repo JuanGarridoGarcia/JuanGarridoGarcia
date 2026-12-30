@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.png"><img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. I build models that end in a decision. Seville, Spain." width="100%"></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.png"><img src="assets/banner.png" alt="Juan Garrido García. Data Scientist, PhD. End to end, from raw data to business value: data, model, decision, value. Seville, Spain." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ Also: pandas, Polars, NumPy, SciPy, LightGBM, CatBoost, SHAP, LangGraph, MCP, Pr
 <details>
 <summary>About the images</summary>
 <br>
-The forecast in the banner is an illustration, not real data. The thesis cover shows a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
+The thesis cover shows a <i>Drosophila</i> compound eye from my PhD thesis. Each triangle joins three neighbouring ommatidia, the units that make up the eye, and its colour shows its area: magenta triangles are larger than green ones.
 Figure adapted from <a href="https://doi.org/10.1038/s41467-026-74276-6">Garrido-García et al., <i>Nature Communications</i> 2026</a>.
 Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT licence), except MLflow, drawn from its logo. Titles in Fraunces and Caveat (OFL licence).
 The bars of the electricity cover are the 365 days of its test year. The quotes of the tender cover come from <a href="https://github.com/JuanGarridoGarcia/public-tender-agents/blob/main/evaluation/opened/exam/20060698.json">a real tender</a> (Origen de los datos: Ministerio de Hacienda).
