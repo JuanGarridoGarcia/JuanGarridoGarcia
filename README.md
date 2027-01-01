@@ -30,7 +30,7 @@
 </p>
 <p align="center">
   <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/"><img src="assets/btn-power-forecast.png" alt="Tomorrow's forecast" height="42"></a> &nbsp;
-  <a href="https://juangarridogarcia.github.io/electricity-price-battery-mlops/monitoring.html"><img src="assets/btn-power-monitoring.png" alt="Live monitoring" height="42"></a> &nbsp;
+  <a href="https://github.com/JuanGarridoGarcia/electricity-price-battery-mlops#video"><img src="assets/btn-power-video.png" alt="3-minute video" height="42"></a> &nbsp;
   <a href="https://github.com/JuanGarridoGarcia/electricity-price-battery-mlops"><img src="assets/btn-power-code.png" alt="Code" height="42"></a>
 </p>
 
